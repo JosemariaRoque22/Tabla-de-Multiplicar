@@ -1,0 +1,14 @@
+C:\Fundamentos del algoritmo\Tabla de multiplicar\TablaDeMultiplicar\bin\Debug\net10.0\TablaDeMultiplicar.exe
+C:\Fundamentos del algoritmo\Tabla de multiplicar\TablaDeMultiplicar\bin\Debug\net10.0\TablaDeMultiplicar.deps.json
+C:\Fundamentos del algoritmo\Tabla de multiplicar\TablaDeMultiplicar\bin\Debug\net10.0\TablaDeMultiplicar.runtimeconfig.json
+C:\Fundamentos del algoritmo\Tabla de multiplicar\TablaDeMultiplicar\bin\Debug\net10.0\TablaDeMultiplicar.dll
+C:\Fundamentos del algoritmo\Tabla de multiplicar\TablaDeMultiplicar\bin\Debug\net10.0\TablaDeMultiplicar.pdb
+C:\Fundamentos del algoritmo\Tabla de multiplicar\TablaDeMultiplicar\obj\Debug\net10.0\TablaDeMultiplicar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Fundamentos del algoritmo\Tabla de multiplicar\TablaDeMultiplicar\obj\Debug\net10.0\TablaDeMultiplicar.AssemblyInfoInputs.cache
+C:\Fundamentos del algoritmo\Tabla de multiplicar\TablaDeMultiplicar\obj\Debug\net10.0\TablaDeMultiplicar.AssemblyInfo.cs
+C:\Fundamentos del algoritmo\Tabla de multiplicar\TablaDeMultiplicar\obj\Debug\net10.0\TablaDeMultiplicar.csproj.CoreCompileInputs.cache
+C:\Fundamentos del algoritmo\Tabla de multiplicar\TablaDeMultiplicar\obj\Debug\net10.0\TablaDeMultiplicar.dll
+C:\Fundamentos del algoritmo\Tabla de multiplicar\TablaDeMultiplicar\obj\Debug\net10.0\refint\TablaDeMultiplicar.dll
+C:\Fundamentos del algoritmo\Tabla de multiplicar\TablaDeMultiplicar\obj\Debug\net10.0\TablaDeMultiplicar.pdb
+C:\Fundamentos del algoritmo\Tabla de multiplicar\TablaDeMultiplicar\obj\Debug\net10.0\TablaDeMultiplicar.genruntimeconfig.cache
+C:\Fundamentos del algoritmo\Tabla de multiplicar\TablaDeMultiplicar\obj\Debug\net10.0\ref\TablaDeMultiplicar.dll
